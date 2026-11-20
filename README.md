@@ -20,6 +20,12 @@ Endlessly curious and learning to build with **AI**. I love thinking about how *
 |---|---|
 | [**Section 31 AI Library**](https://capymura.github.io/section-31/) | A shared library of AI links you can walk through, set in a library orbiting Earth. |
 
+## Writing
+
+| Project | What it is |
+|---|---|
+| [**Privacy, Digital Memory, and the Right to Disappear**](https://github.com/capymura/capymura/blob/main/Right-to-Disappear.pdf) | An essay on the right to be forgotten and on digital memory after death. |
+
 ## Random Creations
 
 | Project | What it is |
@@ -52,6 +58,12 @@ Curiosa sin descanso y aprendiendo a construir con **IA**. Me encanta pensar en 
 | Proyecto | Qué es |
 |---|---|
 | [**Section 31 AI Library**](https://capymura.github.io/section-31/) | Una biblioteca compartida de enlaces sobre IA que puedes recorrer, en una biblioteca que orbita la Tierra. |
+
+## Escritos
+
+| Proyecto | Qué es |
+|---|---|
+| [**Privacidad, memoria digital y el derecho a desaparecer**](https://github.com/capymura/capymura/blob/main/Derecho-a-Desaparecer.pdf) | Un ensayo sobre el derecho al olvido y la memoria digital después de la muerte. |
 
 ## Creaciones varias
 
