@@ -13,7 +13,7 @@ Endlessly curious and learning to build with **AI**. I love thinking about how *
 | [**Databases**](https://capymura.github.io/relational-databases/) | Intro to Databases. |
 | [**EvoState**](https://capymura.github.io/evostate) | Maps how AI is evolving through capability, agency, trust, risk and time. |
 | [**EvoState presentation**](https://github.com/capymura/capymura/blob/main/EvoState-presentation.pdf) | Class slides: what is AI, and where are we really? |
-| [**Job-Posting Dashboard**](https://capymura.github.io/survey-dashboard-design/) | Survey results from a class research project on required and preferred qualifications in entry-level tech job postings. |
+| [**IMT 570 Job-Posting Dashboard**](https://capymura.github.io/survey-dashboard-design/) | Survey results from a class research project on required and preferred qualifications in entry-level tech job postings. |
 
 ## AI and Information Architecture
 
@@ -53,7 +53,7 @@ Curiosa sin descanso y aprendiendo a construir con **IA**. Me encanta pensar en 
 | [**Databases**](https://capymura.github.io/relational-databases/) | Introducción a las bases de datos. |
 | [**EvoState**](https://capymura.github.io/evostate) | Un mapa de cómo evoluciona la IA en capacidad, agencia, confianza, riesgo y tiempo. |
 | [**Presentación de EvoState**](https://github.com/capymura/capymura/blob/main/EvoState-presentacion.pdf) | Diapositivas de clase: ¿qué es la IA y dónde estamos realmente? |
-| [**Job-Posting Dashboard**](https://capymura.github.io/survey-dashboard-design/) | Resultados de una encuesta de un proyecto de investigación de clase sobre los requisitos obligatorios y preferidos en ofertas de empleo de tecnología de nivel inicial. |
+| [**IMT 570 Job-Posting Dashboard**](https://capymura.github.io/survey-dashboard-design/) | Resultados de una encuesta de un proyecto de investigación de clase sobre los requisitos obligatorios y preferidos en ofertas de empleo de tecnología de nivel inicial. |
 
 ## IA y arquitectura de la información
 
