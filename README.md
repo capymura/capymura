@@ -1,3 +1,5 @@
+<img src="banner.svg" alt="CapyMura" width="100%">
+
 # CapyMura 🖖
 
 **English** · [Español](#español)
